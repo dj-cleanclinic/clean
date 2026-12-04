@@ -211,3 +211,23 @@ h1{font-size:38px}h2{font-size:31px}h3{font-size:22px}
 .wrap>.wm.br{bottom:70px;right:-20px;top:auto;left:auto}
 .wrap>.wm.bl{bottom:70px;left:-30px;top:auto;right:auto;transform:rotate(6deg)}
 @media (max-width:700px){.wrap>.wm.tl,.wrap>.wm.bl{left:-40px}.wrap>.wm.mr{right:-60px}.wrap>.wm.ml{left:-60px}.wrap>.wm.tr,.wrap>.wm.br{right:-30px}}
+
+.pcbr{display:none}
+@media (min-width:701px){.pcbr{display:inline}}
+
+.ptbox{display:block;margin-top:40px;color:inherit;text-decoration:none;padding:28px 32px;transition:box-shadow .15s,border-color .15s}
+.ptbox:hover{border-color:#1E5FA8;box-shadow:0 4px 14px rgba(30,95,168,.12)}
+.pgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 36px}
+.pgrid .pt{margin:0;font-size:22px;font-weight:700;color:#1E5FA8;line-height:1.5;text-wrap:balance}
+@media (max-width:700px){.ptbox{margin-top:32px;padding:20px 18px}.pgrid{grid-template-columns:1fr;gap:16px}.pgrid .pt{font-size:clamp(15px,4.3vw,18px)}}
+/* 진료철학 박스 내부 구분선 */
+.ptbox{padding:0;overflow:hidden}
+.pgrid{gap:0}
+.pgrid .pt{padding:26px 22px 26px 28px;border:0 solid #D3E3F3;display:flex;align-items:center}
+.pgrid .pt:nth-child(odd){border-right-width:1px}
+.pgrid .pt:nth-child(-n+2){border-bottom-width:1px}
+@media (max-width:700px){.ptbox{padding:0}.pgrid .pt{padding:16px 18px}.pgrid .pt:nth-child(odd){border-right-width:0}.pgrid .pt:nth-child(-n+2){border-bottom-width:0}.pgrid .pt:not(:last-child){border-bottom-width:1px}}
+
+.pgrid .pt{gap:.35em}.pgrid .pt .n{flex:none}.pgrid .pt .t{display:block}
+.pgrid .pt{display:grid;grid-template-columns:auto 1fr;column-gap:.35em;align-content:center;align-items:start;gap:0 .35em}
+@media (min-width:701px){.pgrid .pt{font-size:20px}}
