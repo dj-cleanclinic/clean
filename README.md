@@ -37,7 +37,7 @@ grep -rn 'class="todo"' .
 ## 올리기 (GitHub Pages)
 1. 저장소 만들고 이 폴더의 파일을 모두 올립니다.
 2. Settings → Pages → Branch: main / root 선택.
-3. 도메인을 연결하면 각 페이지 `<head>`의 canonical 주석(TODO)을 채워 주세요.
+3. canonical, sitemap.xml, robots.txt는 cleanclinic-dj.com 기준으로 설정되어 있습니다.
 
 ## 새 시술 페이지 추가
 `treatments/botox/index.html`을 폴더째 복사해 내용만 바꾸고, 메인 `index.html`의 시술 안내 목록에 링크를 추가합니다.
