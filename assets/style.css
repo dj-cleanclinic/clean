@@ -1,0 +1,213 @@
+*{box-sizing:border-box}
+body{margin:0;font-family:'Noto Sans KR',-apple-system,'Malgun Gothic',sans-serif;color:#1B2733;background:#fff;line-height:1.7;font-size:17px}
+a{color:#1E5FA8}a:hover{color:#164678}
+.top{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;padding:16px 48px;border-bottom:1px solid #D3E3F3}
+.brand{font-size:28px;font-weight:700;color:#1E5FA8;text-decoration:none}
+.top nav{display:flex;flex-wrap:wrap;gap:20px;align-items:center;font-size:16px}
+.top nav a{text-decoration:none;color:#1B2733}
+.top nav a.pill{padding:8px 20px;border-radius:999px;background:#1E5FA8;color:#fff;font-weight:500}
+.sec{padding:80px 48px}.sec.alt{background:#F3F8FD}
+.in{max-width:960px;margin:0 auto}.wrap{max-width:760px;margin:0 auto;padding:40px 24px 64px}
+.hero{padding:96px 48px;background:#EAF4FD;text-align:center}.hero .in{max-width:760px}
+.hero h1{margin:0 0 20px;font-size:44px;line-height:1.35}
+.eyebrow{margin:0 0 12px;font-size:16px;color:#1E5FA8;font-weight:500}
+.hero p{color:#3A4756;font-size:18px;margin:0 0 12px}
+h1{font-size:34px;line-height:1.4;margin:8px 0 8px}
+h2{font-size:28px;line-height:1.4;margin:40px 0 12px}
+.sec h2{margin:0 0 28px;text-align:center;font-size:32px}
+h3{font-size:20px;color:#1E5FA8;margin:24px 0 4px}
+.by,.crumb{font-size:15px;color:#3A4756;margin:0 0 8px}.crumb a{color:#3A4756}
+.btn{display:inline-block;padding:16px 36px;border-radius:999px;background:#1E5FA8;color:#fff;font-size:18px;font-weight:700;text-decoration:none}
+.btn:hover{color:#fff;background:#164678}.btn.line{background:#fff;color:#1E5FA8;border:2px solid #1E5FA8}
+.card{padding:24px;border-radius:12px;background:#fff;border:1px solid #D3E3F3}
+.card .ct{margin:0 0 8px;font-size:20px;font-weight:700;color:#1E5FA8}.card p{margin:0}
+.grid{display:grid;gap:20px}.g1{grid-template-columns:1fr}.g2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.svcgrid{grid-template-columns:repeat(2,minmax(0,1fr))}
+.svcgrid .svc{word-break:keep-all;overflow-wrap:normal;line-height:1.4}
+.svc{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:44px;text-decoration:none;color:#1E5FA8;font-weight:700;font-size:19px}
+.about{display:flex;flex-wrap:wrap;gap:40px;align-items:flex-start}
+.about figure{flex:0 0 200px;margin:0 auto;text-align:center}
+.about img{width:200px;height:200px;border-radius:50%;object-fit:cover;border:4px solid #EAF4FD;box-shadow:0 4px 16px rgba(30,95,168,.15)}
+.about figcaption{margin-top:12px;font-weight:700;color:#1E5FA8;font-size:18px}
+.about .txt{flex:1 1 380px;min-width:0}
+.row{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:4px 16px;padding:12px 0;border-top:1px solid #E3EDF7}
+.pr{text-align:right}.was{color:#5F6B7A;text-decoration:line-through;margin-right:8px}.now{font-weight:700;color:#1E5FA8}
+.note{font-size:15px;color:#3A4756;margin:8px 0 0}
+ul,ol{padding-left:22px}li{margin:6px 0}
+.faq h3{color:#1B2733;font-size:18px;margin:20px 0 2px}.faq p{margin:0}
+.map{max-width:720px;margin:28px auto 0;border-radius:16px;overflow:hidden;border:1px solid #D3E3F3}.map img{display:block;width:100%;height:auto}
+.center{text-align:center}.book{background:#1E5FA8;color:#fff;text-align:center}.book h2{color:#fff}
+.book .btn{background:#fff;color:#164678;margin:6px}.book .btn.line{background:transparent;color:#fff;border-color:#fff}
+.foot{padding:32px 48px;font-size:14px;color:#3A4756;text-align:center;background:#F3F8FD}
+mark.todo{background:#FFF3B0;color:#1B2733;padding:0 3px;border-radius:3px}
+@media (max-width:700px){
+body{font-size:18px}.top,.foot{padding:14px 20px}.sec{padding:48px 20px}.hero{padding:56px 20px}
+.hero h1{font-size:32px}h1{font-size:28px}h2,.sec h2{font-size:26px}.wrap{padding:28px 20px 48px}
+.g2{grid-template-columns:1fr}.pr{text-align:left}.about figure{flex-basis:100%}
+.top nav{gap:14px;font-size:17px}.btn{font-size:19px}.svcgrid{gap:12px}.svcgrid .card{padding:14px 12px}.svc{font-size:clamp(13px,3.6vw,17px);gap:4px}.svc span[aria-hidden]{display:none}}
+
+/* 단어 중간에서 줄바꿈되지 않도록: 공백(단어 끝)에서만 줄바꿈, 너무 긴 문자열만 예외 */
+html,body{word-break:keep-all;overflow-wrap:break-word}
+h1,h2,h3,.ct{text-wrap:balance}
+p,li{text-wrap:pretty}
+
+.nw{white-space:nowrap}
+
+/* 상단 메뉴 버튼 (연한 쿨톤 스카이블루) */
+.top nav{gap:10px;flex-wrap:nowrap}
+.top nav a{padding:8px 18px;border-radius:999px;background:#DCEEFB;color:#14507F;font-weight:500;white-space:nowrap}
+.top nav a:hover{background:#C6E3F7}
+.top nav a.pill{background:#1E5FA8;color:#fff}
+@media (max-width:700px){.top{padding:12px 12px;gap:8px}.top .brand{width:100%;font-size:32px;line-height:1.3}.top nav{width:100%;justify-content:space-between;gap:4px}.top nav a{padding:6px 7px;font-size:clamp(10.5px,3.1vw,15px)}}
+
+/* 시술 안내 박스: 눌러서 이동할 수 있음을 표시 */
+.svcgrid .svc{background:#F3F9FE;border-color:#BFDDF3;box-shadow:0 2px 0 #D3E7F6;transition:transform .15s,box-shadow .15s,background .15s}
+.svcgrid .svc:hover,.svcgrid .svc:focus-visible{background:#E4F2FC;transform:translateY(-2px);box-shadow:0 4px 10px rgba(30,95,168,.18)}
+.svcgrid .svc span[aria-hidden]{display:inline-flex!important;flex:none;align-items:center;justify-content:center;width:26px;height:26px;border-radius:50%;background:#1E5FA8;color:#fff;font-size:18px;line-height:1;padding-bottom:2px}
+.svc-hint{margin:-12px 0 24px;text-align:center;font-size:15px;color:#1E5FA8;font-weight:500}
+@media (max-width:700px){.svcgrid .svc span[aria-hidden]{width:20px;height:20px;font-size:14px}.svc-hint{font-size:15px}}
+
+/* 모바일에서만 줄바꿈 */
+.mb{display:inline}
+@media (max-width:700px){.mb{display:block}}
+
+
+
+/* 진료시간: 표 형태 */
+.hrs{max-width:560px;text-align:left}.hrs h2{text-align:center}
+.hrs .hh{margin:0;text-align:left;font-size:32px}
+.hrs .hsub{margin:6px 0 0;color:#5F6B7A;font-size:16px;letter-spacing:.04em}
+.hrs .hline{width:56px;border:0;border-top:2px solid #BFDDF3;margin:20px 0 8px}
+.hlist{margin:0}
+.hlist>div{display:flex;gap:20px;padding:16px 0;border-bottom:1px solid #D3E3F3}
+.hlist dt{flex:0 0 5.5em;font-weight:500;color:#3A4756;font-size:19px}
+.hlist dd{margin:0;font-size:19px;color:#1B2733;font-variant-numeric:tabular-nums}
+.hlist .lunch{display:block;margin-top:4px;font-size:15px;color:#5F6B7A}
+.hnote{margin:16px 0 0;font-size:16px;color:#3A4756}
+@media (max-width:700px){.hrs .hh{font-size:28px}.hlist>div{gap:14px}.hlist dt,.hlist dd{font-size:clamp(16px,4.6vw,19px)}.hlist dt{flex-basis:4.6em}.hlist .lunch{font-size:14px}}
+
+/* 섹션 제목 왼쪽 정렬 */
+.sec h2,.hrs h2{text-align:left}
+#services .in>h2+p.center{text-align:left}
+
+/* 히어로 배경 사진 */
+.hero{background:linear-gradient(rgba(255,255,255,.18),rgba(255,255,255,.18)),#EAF4FD url(img/hero-bg.webp) left center/cover no-repeat}
+.hero .in{margin-left:auto;margin-right:6%;max-width:620px}
+@media (max-width:900px){.hero .in{margin:0 auto}}
+@media (max-width:700px){.hero{background:linear-gradient(rgba(255,255,255,.35),rgba(255,255,255,.72) 45%,rgba(255,255,255,.85)),#EAF4FD url(img/hero-bg.webp) 12% top/cover no-repeat}}
+
+/* 네이버 버튼: 네이버 고유 초록 */
+.btn[href*="naver"],.book .btn[href*="naver"],.btn.line[href*="naver"],.book .btn.line[href*="naver"]{background:#03C75A;color:#fff;border:2px solid #03C75A}
+.btn[href*="naver"]:hover,.book .btn[href*="naver"]:hover{background:#02B351;border-color:#02B351;color:#fff}
+
+/* PC 전용 배치 (701px 이상) */
+@media (min-width:701px){
+#about .grid.g1{grid-template-columns:repeat(2,minmax(0,1fr))}
+.hrs{max-width:960px}.hrs .hlist,.hrs .hnote{max-width:560px}
+#booking .in{max-width:960px!important}
+#booking .in>div{flex-wrap:nowrap}
+#booking .btn{white-space:nowrap;margin:6px 4px}
+#location .map{max-width:960px}
+#location .map img{height:460px;object-fit:cover;object-position:center 68%}
+}
+
+@media (min-width:701px){
+.hrs .hlist,.hrs .hnote{max-width:680px}
+.hlist .lunch{display:inline-block;margin:0 0 0 14px;white-space:nowrap}
+.hlist dd{white-space:nowrap}
+.hlist>div{align-items:baseline}
+}
+
+/* PC 글씨 크기 키우기 (701px 이상) */
+@media (min-width:701px){
+body{font-size:19px}
+.brand{font-size:30px}
+.top nav{font-size:18px}.top nav a{padding:9px 20px}
+.hero h1{font-size:52px}
+.eyebrow{font-size:19px}
+.hero p{font-size:21px}
+.btn{font-size:21px}
+h1{font-size:38px}h2{font-size:31px}h3{font-size:22px}
+.sec h2,.hrs .hh{font-size:36px}
+.card .ct{font-size:22px}
+.svc{font-size:22px}
+.svc-hint{font-size:17px}
+.about .txt p:first-child{font-size:21px!important}
+.about figcaption{font-size:20px}
+.by,.crumb,.note{font-size:16px}
+.faq h3{font-size:20px}
+.hlist dt,.hlist dd{font-size:22px}
+.hlist .lunch{font-size:17px}
+.hrs .hlist,.hrs .hnote{max-width:780px}
+.hnote{font-size:18px}
+.foot{font-size:16px}
+}
+
+/* PC: 인사말을 사진(원) 높이에 맞추기 */
+@media (min-width:701px){
+.about{flex-wrap:nowrap;align-items:flex-start}
+.about .txt{height:208px;display:flex;flex-direction:column;justify-content:center}
+.about .txt p:first-child{font-size:28px!important;line-height:1.45;margin:0 0 14px!important}
+.about .txt p:last-child{font-size:23px;line-height:1.7}
+}
+
+/* 진료시간 흰색, 진료예약 연한 블루 */
+#hours{background:#fff}
+.book{background:#E4F2FC;color:#1B2733}.book h2{color:#1B2733}
+.book .btn{background:#1E5FA8;color:#fff}.book .btn:hover{background:#164678;color:#fff}
+.book .btn[href*="naver"]{background:#03C75A;border-color:#03C75A;color:#fff}
+.book .btn[href*="naver"]:hover{background:#02B351;border-color:#02B351}
+
+/* 푸터 흰색 배경 */
+.foot{background:#fff}
+
+/* 푸터 정보 줄 */
+.foot .fl{margin:0 0 6px;line-height:1.7}.foot .copy{margin-top:12px;font-size:14px;color:#5F6B7A}.foot .sep{margin:0 6px;color:#9AA7B5}
+
+/* 전화예약: 흰 바탕 + 파란 글씨 */
+.book .btn[href^="tel"]{background:#fff;color:#1E5FA8;border:2px solid #fff}
+.book .btn[href^="tel"]:hover{background:#F3F9FE;color:#164678;border-color:#F3F9FE}
+
+/* 진료시간 박스 */
+#hours .hbox{background:#fff;border:1px solid #D3E3F3;border-radius:16px;padding:12px 40px 28px}
+#hours .hlist>div{border-bottom-color:#DCEAF6}
+@media (max-width:700px){#hours{padding-left:20px;padding-right:20px}#hours .hbox{padding:6px 18px 22px}}
+
+@media (min-width:701px){#hours .hrs .hlist,#hours .hrs .hnote{max-width:none}}
+
+#hours .hlist,#hours .hnote{max-width:none}
+#hours h2{text-align:left}
+
+@media (max-width:700px){.foot .sep{display:none}.foot .fl .nw{display:block}.foot .fl .nw+.nw{margin-top:2px}}
+
+/* 전화예약 버튼: 흰 바탕 + 파란 글씨 + 얇은 라운드 테두리 (모든 페이지) */
+.btn[href^="tel"],.book .btn[href^="tel"]{background:#fff;color:#1E5FA8;border:1.5px solid #1E5FA8}
+.btn[href^="tel"]:hover,.book .btn[href^="tel"]:hover{background:#EAF4FD;color:#164678;border-color:#164678}
+
+.btn[href*="naver"],.book .btn[href*="naver"],.btn.line[href*="naver"],.book .btn.line[href*="naver"]{border-width:1.5px}
+
+/* 진료 예약 영역의 전화예약 버튼: 테두리 없음 */
+.book .btn[href^="tel"]{border-color:#fff}
+.book .btn[href^="tel"]:hover{border-color:#F3F9FE;background:#F3F9FE}
+
+.svc .lb{display:flex;align-items:center;gap:12px;min-width:0}
+.svc .ic{width:28px;height:28px;flex:none;color:#1E5FA8}
+@media (max-width:700px){.svc .lb{gap:6px}.svc .ic{width:18px;height:18px}}
+
+.brand{display:inline-flex;align-items:center;gap:10px}
+.brand .blogo{width:40px;height:40px;flex:none}
+.flogo{display:block;margin:0 auto 10px;width:56px;height:56px}
+@media (max-width:700px){.brand .blogo{width:34px;height:34px}.top .brand{display:flex}.flogo{width:48px;height:48px}}
+
+.wrap{position:relative;overflow:clip}
+.wrap>*{position:relative;z-index:1}
+.wrap>.wm{position:absolute;z-index:0;right:-20px;top:70px;width:380px;height:380px;color:#1E5FA8;opacity:.08;pointer-events:none}
+@media (max-width:700px){.wrap>.wm{width:240px;height:240px;right:-30px;top:90px;opacity:.07}}
+
+.wrap>.wm.tr{top:70px;right:-20px;left:auto;bottom:auto}
+.wrap>.wm.tl{top:70px;left:-30px;right:auto;bottom:auto;transform:rotate(-8deg)}
+.wrap>.wm.mr{top:50%;right:-50px;left:auto;bottom:auto;transform:translateY(-50%) rotate(8deg)}
+.wrap>.wm.ml{top:50%;left:-50px;right:auto;bottom:auto;transform:translateY(-50%) rotate(-6deg)}
+.wrap>.wm.br{bottom:70px;right:-20px;top:auto;left:auto}
+.wrap>.wm.bl{bottom:70px;left:-30px;top:auto;right:auto;transform:rotate(6deg)}
+@media (max-width:700px){.wrap>.wm.tl,.wrap>.wm.bl{left:-40px}.wrap>.wm.mr{right:-60px}.wrap>.wm.ml{left:-60px}.wrap>.wm.tr,.wrap>.wm.br{right:-30px}}
