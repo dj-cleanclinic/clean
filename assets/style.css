@@ -43,7 +43,7 @@ mark.todo{background:#FFF3B0;color:#1B2733;padding:0 3px;border-radius:3px}
 @media (max-width:700px){
 body{font-size:18px}.top,.foot{padding:14px 20px}.sec{padding:48px 20px}.hero{padding:56px 20px}
 .hero h1{font-size:32px}h1{font-size:28px}h2,.sec h2{font-size:26px}.wrap{padding:28px 20px 48px}
-.g2{grid-template-columns:1fr}.pr{text-align:left}.about figure{flex-basis:100%}
+.g2{grid-template-columns:1fr}.pr{text-align:right;margin-left:auto}.about figure{flex-basis:100%}
 .top nav{gap:14px;font-size:17px}.btn{font-size:19px}.svcgrid{gap:12px}.svcgrid .card{padding:14px 12px}.svc{font-size:clamp(13px,3.6vw,17px);gap:4px}.svc span[aria-hidden]{display:none}}
 
 /* 단어 중간에서 줄바꿈되지 않도록: 공백(단어 끝)에서만 줄바꿈, 너무 긴 문자열만 예외 */
@@ -231,3 +231,55 @@ h1{font-size:38px}h2{font-size:31px}h3{font-size:22px}
 .pgrid .pt{gap:.35em}.pgrid .pt .n{flex:none}.pgrid .pt .t{display:block}
 .pgrid .pt{display:grid;grid-template-columns:auto 1fr;column-gap:.35em;align-content:center;align-items:start;gap:0 .35em}
 @media (min-width:701px){.pgrid .pt{font-size:20px}}
+/* 상세페이지 비교표 */
+.tbl{overflow-x:auto;margin:16px 0 8px}
+.tbl table{width:100%;border-collapse:collapse;font-size:15px;line-height:1.6;min-width:520px}
+.tbl th,.tbl td{border:1px solid #D3E3F3;padding:10px 12px;text-align:left;vertical-align:top}
+.tbl thead th{background:#EEF5FC;color:#1E5FA8;font-weight:700}
+.tbl tbody th{background:#F7FAFD;font-weight:700;white-space:nowrap}
+.srcs{font-size:14px;color:#5A6878}
+.tblhint{display:none}@media (max-width:700px){.tblhint{display:block;font-size:13px;color:#5A6878;margin:12px 0 -8px;text-align:right}}
+.pgap{display:inline-block;width:18px}
+
+/* 새소식 · 원장 칼럼 */
+.tabs{display:flex;gap:8px;margin:16px 0 8px;flex-wrap:wrap}
+.tabs a{padding:8px 18px;border-radius:999px;background:#DCEEFB;color:#14507F;text-decoration:none;font-weight:500}
+.tabs a.on{background:#1E5FA8;color:#fff}
+.plist{list-style:none;padding:0;margin:12px 0}
+.plist li{margin:0;border-top:1px solid #E3EDF7}
+.plist li:last-child{border-bottom:1px solid #E3EDF7}
+.plist a{display:block;padding:16px 0;text-decoration:none;color:#1B2733}
+.plist a:hover .ptitle{text-decoration:underline}
+.plist .ptitle{display:block;font-weight:700;color:#1E5FA8}
+.plist .pdate{display:block;font-size:15px;color:#5F6B7A;margin-top:2px}
+.plist .psum{display:block;color:#3A4756;margin-top:4px;font-size:16px}
+.postmeta{font-size:15px;color:#5F6B7A;margin:0 0 20px}
+.pdisc{font-size:15px;color:#3A4756;background:#F3F8FD;border-radius:8px;padding:12px 16px;margin:28px 0}
+.newsbox h3{margin-top:0}
+
+.btnrow{display:flex;flex-wrap:wrap;justify-content:center;gap:12px}
+@media (max-width:700px){.btnrow .btn{flex:1 1 0;min-width:0;padding:16px 10px;font-size:18px;text-align:center}}
+
+/* 홈 화면 최신 새소식 (최근 2건) */
+.newsbar{background:#F3F8FD;border-bottom:1px solid #DCEAF6;padding:18px 48px}
+.newsbar .in{display:flex;align-items:flex-start;gap:10px 18px}
+.newsbar .nhead{display:contents}
+.newsbar .nlabel{flex:none;padding:4px 14px;border-radius:999px;background:#1E5FA8;color:#fff;font-weight:700;font-size:15px;margin-top:2px}
+.newsbar .nlist{flex:1 1 auto;min-width:0;list-style:none;margin:0;padding:0}
+.newsbar .nlist li{display:flex;align-items:baseline;gap:4px 14px;margin:0;padding:4px 0}
+.newsbar .ntitle{flex:1 1 auto;min-width:0;font-weight:700;color:#1B2733;text-decoration:none}
+.newsbar .ntitle:hover{text-decoration:underline;color:#1E5FA8}
+.newsbar .ndate{flex:none;font-size:15px;color:#5F6B7A}
+.newsbar .nmore{flex:none;font-size:15px;color:#1E5FA8;text-decoration:none;font-weight:500;margin-top:5px;order:3}
+@media (max-width:700px){
+.newsbar{padding:14px 20px}
+.newsbar .in{flex-wrap:wrap}
+.newsbar .nhead{display:flex;width:100%;align-items:center;justify-content:space-between}
+.newsbar .nmore{margin-top:0}
+.newsbar .nlist{flex-basis:100%}
+.newsbar .nlist li{flex-wrap:wrap;padding:6px 0}
+.newsbar .ntitle{flex-basis:100%}
+.newsbar .ndate{margin-top:-2px}
+}
+/* 히어로 문구: 화면 폭에 맞춰 자연스러운 줄바꿈 */
+.hero p{text-wrap:balance}
