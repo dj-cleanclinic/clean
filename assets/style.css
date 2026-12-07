@@ -97,8 +97,8 @@ p,li{text-wrap:pretty}
 @media (max-width:700px){.hero{background:linear-gradient(rgba(255,255,255,.35),rgba(255,255,255,.72) 45%,rgba(255,255,255,.85)),#EAF4FD url(img/hero-bg.webp) 12% top/cover no-repeat}}
 
 /* 네이버 버튼: 네이버 고유 초록 */
-.btn[href*="naver"],.book .btn[href*="naver"],.btn.line[href*="naver"],.book .btn.line[href*="naver"]{background:#03C75A;color:#fff;border:2px solid #03C75A}
-.btn[href*="naver"]:hover,.book .btn[href*="naver"]:hover{background:#02B351;border-color:#02B351;color:#fff}
+.btn[href*="naver"],.book .btn[href*="naver"],.btn.line[href*="naver"],.book .btn.line[href*="naver"]{background:#1E5FA8;color:#fff;border:2px solid #1E5FA8}
+.btn[href*="naver"]:hover,.book .btn[href*="naver"]:hover{background:#164678;border-color:#164678;color:#fff}
 
 /* PC 전용 배치 (701px 이상) */
 @media (min-width:701px){
@@ -155,8 +155,8 @@ h1{font-size:38px}h2{font-size:31px}h3{font-size:22px}
 #hours{background:#fff}
 .book{background:#E4F2FC;color:#1B2733}.book h2{color:#1B2733}
 .book .btn{background:#1E5FA8;color:#fff}.book .btn:hover{background:#164678;color:#fff}
-.book .btn[href*="naver"]{background:#03C75A;border-color:#03C75A;color:#fff}
-.book .btn[href*="naver"]:hover{background:#02B351;border-color:#02B351}
+.book .btn[href*="naver"]{background:#1E5FA8;border-color:#1E5FA8;color:#fff}
+.book .btn[href*="naver"]:hover{background:#164678;border-color:#164678;color:#fff}
 
 /* 푸터 흰색 배경 */
 .foot{background:#fff}
