@@ -283,3 +283,6 @@ h1{font-size:38px}h2{font-size:31px}h3{font-size:22px}
 }
 /* 히어로 문구: 화면 폭에 맞춰 자연스러운 줄바꿈 */
 .hero p{text-wrap:balance}
+
+/* 예약 안내 문구: 줄바꿈 균형 */
+.book p{text-wrap:balance}
