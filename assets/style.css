@@ -301,3 +301,8 @@ h1{font-size:38px}h2{font-size:31px}h3{font-size:22px}
 @media (min-width:701px){.hero h1.eyebrow{font-size:19px}.hero .slogan{font-size:52px}}
 .hero h1.eyebrow .hsep{margin:0 4px;color:#9AA7B5}
 @media (max-width:700px){.hero h1.eyebrow .hsep{display:none}.hero h1.eyebrow .nw{display:block}}
+
+/* 진료철학 5번째 항목 (전체 너비) */
+.pgrid .pt:nth-child(5){grid-column:1/-1;border-right-width:0}
+.pgrid .pt:nth-child(-n+4){border-bottom-width:1px}
+@media (max-width:700px){.pgrid .pt:nth-child(-n+4){border-bottom-width:1px}}
