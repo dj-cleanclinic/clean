@@ -306,3 +306,49 @@ h1{font-size:38px}h2{font-size:31px}h3{font-size:22px}
 .pgrid .pt:nth-child(5){grid-column:1/-1;border-right-width:0}
 .pgrid .pt:nth-child(-n+4){border-bottom-width:1px}
 @media (max-width:700px){.pgrid .pt:nth-child(-n+4){border-bottom-width:1px}}
+
+/* 사진 */
+.photo{margin:24px auto;text-align:center}
+.photo img{display:block;width:100%;height:auto;max-width:620px;margin:0 auto;border-radius:14px}
+.photo.v img{max-width:340px}
+.photo figcaption{margin-top:8px;font-size:15px;color:#5A6776}
+#tour .tgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+#tour .tgrid figure{margin:0}
+#tour .tgrid img{display:block;width:100%;aspect-ratio:4/3;height:auto;object-fit:cover;border-radius:12px}
+#tour .tgrid figcaption{margin-top:8px;font-size:15px;text-align:center;color:#3A4756}
+@media (min-width:901px){#tour .tgrid{grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}}
+
+/* 찾아오는 길 */
+#location .rt-h{margin:56px 0 8px;text-align:center;font-size:24px;line-height:1.4}
+#location .rt-lead{margin:0 0 8px;color:#3A4756}
+#location .rt-s{margin:28px 0 12px;font-size:18px;color:#1E5FA8}
+.route{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 14px;align-items:start}
+.route li{margin:0}
+.route figure{margin:0}
+.route img{display:block;width:100%;height:auto;border-radius:12px}
+.route figcaption{margin-top:8px;font-size:15px;line-height:1.6;color:#3A4756}
+.route figcaption b{color:#1E5FA8;margin-right:2px}
+.route li.wide{grid-column:1/-1}
+.route li.wide img{max-width:620px;margin:0 auto}
+@media (min-width:901px){.route{grid-template-columns:repeat(3,minmax(0,1fr));gap:22px 18px}.route.car{grid-template-columns:repeat(2,minmax(0,1fr));max-width:700px}}
+/* 병원 둘러보기 6장 */
+@media (min-width:901px){#tour .tgrid{grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}}
+
+/* 병원 둘러보기 페이지: 마지막 줄 가운데 정렬, 세로 사진 */
+#tour .tgflex{display:flex;flex-wrap:wrap;justify-content:center;gap:14px}
+#tour .tgflex figure{flex:0 0 calc(50% - 7px)}
+@media (min-width:901px){#tour .tgflex{gap:20px}#tour .tgflex figure{flex:0 0 calc(33.333% - 13.4px)}}
+#tour .lockdoor{margin:28px auto 0;text-align:center}
+#tour .lockdoor img{width:100%;max-width:300px;aspect-ratio:3/4;object-fit:cover;border-radius:12px;margin:0 auto;display:block}
+#tour .lockdoor figcaption{margin-top:8px;font-size:15px;color:#3A4756}
+
+/* 홈 병원 둘러보기: 대표 사진 3장 */
+#tour .tg3{grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;max-width:760px;margin:0 auto}
+#tour .tg3 figcaption{font-size:14px}
+@media (min-width:901px){#tour .tg3{gap:18px}#tour .tg3 figcaption{font-size:15px}}
+
+/* 찾아오는 길: 사진 크기 통일(정사각형) */
+.route li:not(.wide) img{aspect-ratio:1/1;object-fit:cover;object-position:50% 50%}
+.route img[src*="route-1-"]{object-position:50% 60%}
+@media (min-width:901px){.route.car{grid-template-columns:repeat(3,minmax(0,1fr));max-width:none}}
+.route figcaption{padding-right:6px}
