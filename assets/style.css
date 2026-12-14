@@ -337,7 +337,7 @@ h1{font-size:38px}h2{font-size:31px}h3{font-size:22px}
 /* 병원 둘러보기 페이지: 마지막 줄 가운데 정렬, 세로 사진 */
 #tour .tgflex{display:flex;flex-wrap:wrap;justify-content:center;gap:14px}
 #tour .tgflex figure{flex:0 0 calc(50% - 7px)}
-@media (min-width:901px){#tour .tgflex{gap:20px}#tour .tgflex figure{flex:0 0 calc(33.333% - 13.4px)}}
+@media (min-width:901px){#tour .tgflex{gap:20px;width:min(960px,94vw);position:relative;left:50%;transform:translateX(-50%)}#tour .tgflex figure{flex:0 0 calc(25% - 15px)}}
 #tour .lockdoor{margin:28px auto 0;text-align:center}
 #tour .lockdoor img{width:100%;max-width:300px;aspect-ratio:3/4;object-fit:cover;border-radius:12px;margin:0 auto;display:block}
 #tour .lockdoor figcaption{margin-top:8px;font-size:15px;color:#3A4756}
@@ -352,3 +352,4 @@ h1{font-size:38px}h2{font-size:31px}h3{font-size:22px}
 .route img[src*="route-1-"]{object-position:50% 60%}
 @media (min-width:901px){.route.car{grid-template-columns:repeat(3,minmax(0,1fr));max-width:none}}
 .route figcaption{padding-right:6px}
+.wrap.tourpg{overflow:visible}
